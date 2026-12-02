@@ -66,7 +66,7 @@
 
 ## 📂 Featured Projects
 
-### ✅ AI Habit Tracker
+### 🤖 AI Habit Tracker
 <sub>MongoDB | Express | React | Node.js | Gemini</sub>
 
 - Habit tracking app that gives AI-powered insights on your daily progress
