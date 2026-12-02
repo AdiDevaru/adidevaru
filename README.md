@@ -22,7 +22,7 @@
 
 ## 🏆 Achievements
 - 🧩 Solved **100+ LeetCode problems**
-- 🚀 Attempted **5+ hackathons**
+- 🚀 Participated in **5+ hackathons**
 - 👥 Mentored interns and juniors on project pipelines and code quality
 
 ## 🛠️ Tech Stack
