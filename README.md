@@ -64,8 +64,6 @@
 [![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)](https://docs.aws.amazon.com/)
 [![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)](https://learning.postman.com/docs/)
 
----
-
 ## 📂 Featured Projects
 
 ### ✅ AI Habit Tracker
