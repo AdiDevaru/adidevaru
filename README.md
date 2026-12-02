@@ -4,12 +4,13 @@
 
 # Hi, I'm Adithya Devaru 👋
 ### GenAI & Full Stack Engineer
-#### Bengaluru, India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Adithya-Devaru)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adidevaru2002@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:adidevaru2002@gmail.com)
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/25486379/adi-devaru)
 ![Profile Views](https://komarev.com/ghpvc/?username=AdiDevaru&color=blue)
+
+[![Location](https://img.shields.io/badge/Bengaluru,_India-4285F4?logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Bengaluru)
 
 </div>
 
@@ -68,10 +69,10 @@
 ## 📂 Featured Projects
 
 ### ✅ AI Habit Tracker
-<sub>**Tech Stack:** MongoDB | Express | React | Node.js | Gemini</sub>
+<sub>MongoDB | Express | React | Node.js | Gemini</sub>
 
 - Habit tracking app that gives AI-powered insights on your daily progress
-- Full stack MERN app with Gemini integration for personalized suggestions
+- Full stack MERN app with Gemini LLM integration for personalized suggestions
 
 <a href="https://github.com/AdiDevaru/AI-Habit-Tracker"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repo"/></a>
 <a href="https://ai-habit-tracker-pearl.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-2EA043?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
@@ -79,16 +80,15 @@
 ---
 
 ### 📞 AI Call Guide
-<sub>**Tech Stack:** React | FastAPI | PostgreSQL | Gemini</sub>
+<sub>React | FastAPI | PostgreSQL | Gemini</sub>
 
 - AI-powered cold call assistant that guides you through a call in real time
-- React frontend with a FastAPI and PostgreSQL backend, powered by Gemini
+- React frontend with a FastAPI and PostgreSQL backend, powered by Gemini LLM
 
 <a href="https://github.com/AdiDevaru/AI-Call-Guide"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repo"/></a>
 <a href="https://ai-call-guide.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-2EA043?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
 
 ## 📊 GitHub Stats
-<img src="https://github-readme-stats.vercel.app/api?username=AdiDevaru&show_icons=true&theme=tokyonight" height="150"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=AdiDevaru&theme=tokyonight" height="150"/>
 
 ## 📫 Let's connect
